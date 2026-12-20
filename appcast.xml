@@ -24,7 +24,6 @@
       <sparkle:version>50</sparkle:version>
       <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <sparkle:channel>beta</sparkle:channel>
       <enclosure url="https://github.com/christianmueller1970-oss/remote-app-releases/releases/download/v0.4.0-50/RemoteApp-0.4.0-50.zip" sparkle:edSignature="Lf5CuCU+WgN0NidZUZHyqZE+oq53QUTsD/B0SjW1z098sYghpb+M13ci4lSxoNZjyuYK0XUgKW48Pe4m5giFDA==" length="1364269" type="application/octet-stream"/>
     </item>
   </channel>
