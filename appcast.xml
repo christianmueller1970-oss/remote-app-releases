@@ -2,5 +2,14 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>RemoteApp</title>
+    <item>
+      <title>0.2.0</title>
+      <pubDate>Sun, 20 Dec 2026 14:06:11 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/christianmueller1970-oss/remote-app-releases/releases/download/v0.2.0-35/RemoteApp-0.2.0-35.zip" sparkle:edSignature="kr6zoYxWb9ecumQcH7MfiQUoA4V211XNUalZdYgTDnkNYtgQIx+Dsa9JNN4T9tx1Kkb/zIbUwy0/LuJf4b8hDQ==" length="1281229" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
