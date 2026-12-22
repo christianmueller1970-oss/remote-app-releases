@@ -74,5 +74,14 @@
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
       <enclosure url="https://github.com/christianmueller1970-oss/remote-app-releases/releases/download/v0.5.0-113/RemoteApp-0.5.0-113.zip" sparkle:edSignature="M/hys5Z8VboFrWJA2966Vvjz4ZdmcDzwLIbW8g2HH1IH0UMpbm4mKCyt6Iz5o6U34ZeT/Qlz1qWAysj6cEvtCw==" length="1498488" type="application/octet-stream"/>
     </item>
+    <item>
+      <title>0.6.0</title>
+      <pubDate>Tue, 22 Dec 2026 19:31:04 GMT</pubDate>
+      <sparkle:version>122</sparkle:version>
+      <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <enclosure url="https://github.com/christianmueller1970-oss/remote-app-releases/releases/download/v0.6.0-122/RemoteApp-0.6.0-122.zip" sparkle:edSignature="FJAv6WUk69AphVFuOT6iOzyF0h3mgqnjQyUBET02PqTYy7AmUzuveeGQL8IGLYhlffFrym5cDOAcGTcCgs1LCA==" length="1517851" type="application/octet-stream"/>
+    </item>
   </channel>
 </rss>
